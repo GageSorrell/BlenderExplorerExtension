@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "vscode-iteration-mcp": {
+      "args": [
+        "C:\\Users\\Gage\\AppData\\Local\\vscode-iteration-mcp\\bin\\vscode-iteration-mcp-bridge.js",
+        "--workspace",
+        "e:\\BlenderExplorerExtension",
+        "--port",
+        "0"
+      ],
+      "command": "node",
+      "type": "stdio"
+    }
+  }
+}

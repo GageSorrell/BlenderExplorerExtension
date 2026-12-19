@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/GageSorrell/BlenderExplorerExtension/blob/Master/schemas/settings.schema.json",
+  "title": "Blender Explorer Extension settings",
+  "type": "object",
+  "required": ["$schema", "blenderExecutablePath", "supportedFormats"],
+  "properties": {
+    "$schema": {
+      "const": "https://github.com/GageSorrell/BlenderExplorerExtension/blob/Master/schemas/settings.schema.json"
+    },
+    "blenderExecutablePath": {
+      "description": "Absolute Windows path to blender.exe.",
+      "type": "string",
+      "pattern": "^(?:[A-Za-z]:[\\\\/]|[\\\\/]{2}[^\\\\/:?*<>|\"\\u0000-\\u001F]+[\\\\/][^\\\\/:?*<>|\"\\u0000-\\u001F]+[\\\\/]|\\\\\\\\\\?\\\\(?:[A-Za-z]:\\\\|[Uu][Nn][Cc]\\\\[^\\\\/:?*<>|\"\\u0000-\\u001F]+\\\\[^\\\\/:?*<>|\"\\u0000-\\u001F]+\\\\))(?:[^\\\\/:?*<>|\"\\u0000-\\u001F]+[\\\\/])*[Bb][Ll][Ee][Nn][Dd][Ee][Rr]\\.[Ee][Xx][Ee]$"
+    },
+    "supportedFormats": {
+      "description": "Extensions with an optional leading dot. An empty array hides the command for all extensions.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\.?[^.<>:\"/\\\\|?*\\u0000-\\u0020\\u007F]+$"
+      }
+    }
+  }
+}

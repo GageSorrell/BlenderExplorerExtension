@@ -1,0 +1,5 @@
+#pragma once
+
+namespace blender_explorer {
+inline constexpr char settings_schema_json[] = R"settings_schema(@settings_schema_json@)settings_schema";
+}

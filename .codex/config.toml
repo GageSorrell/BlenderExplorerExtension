@@ -1,2 +1,6 @@
 [features]
 hooks = true
+
+[mcp_servers.vscode-iteration-mcp]
+command = "node"
+args = ["C:\\Users\\Gage\\AppData\\Local\\vscode-iteration-mcp\\bin\\vscode-iteration-mcp-bridge.js","--workspace","e:\\BlenderExplorerExtension","--port","0"]
